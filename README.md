@@ -1,54 +1,44 @@
-# 🔒 ENCRIPT-A: Encriptador y Desencriptador Morse
+# ENCRIPT-A: Morse Code Encoder and Decoder
 
-Este proyecto es una aplicación de escritorio desarrollada en Java y NetBeans que permite a los usuarios encriptar texto normal a **Código Morse** y, de forma inversa, desencriptar secuencias Morse de nuevo a texto plano.
+**English** · [Español](README.es.md)
 
-El núcleo del proyecto se basa en la implementación eficiente de la lógica de conversión bidireccional, gestionando caracteres especiales y asegurando una interfaz de usuario limpia.
+Java Swing desktop app (NetBeans project) that converts plain text into **Morse code** and decodes Morse sequences back into text.
 
----
+## Features
 
-## ✨ Características y Lógica Algorítmica
+- **Encode (text → Morse):** letters, numbers and special characters mapped to dots and dashes, with correct separation between letters and words.
+- **Decode (Morse → text):** reads Morse sequences and validates the separators between letters and words.
+- Simple start screen that leads to each tool.
 
-El sistema maneja dos flujos de trabajo principales:
+## Tech stack
 
-### 1. Encriptación (Texto a Morse)
+Java · Swing · Apache NetBeans
 
-* **Función:** Convierte texto ingresado (letras, números y caracteres especiales) a su representación en Código Morse (`.`, `-`).
-* **Lógica Clave:** Uso de estructuras de datos (posiblemente Mapas o Diccionarios) para mapear cada carácter alfabético a su secuencia Morse correspondiente, manejando la separación correcta entre letras y palabras.
+## Getting started
 
-### 2. Desencriptación (Morse a Texto)
+```bash
+git clone https://github.com/valeriaflorezs/ENCRIPT-A.git
+cd ENCRIPT-A
+java -jar Segundo_Lab_Encriptador-Morse_KB_VF.jar
+```
 
-* **Función:** Transforma secuencias de Código Morse a su equivalente en lenguaje humano.
-* **Validación:** El sistema debe manejar y validar correctamente los separadores de espacio (ej., un espacio para separar letras, tres espacios para separar palabras) para una interpretación precisa.
+Or open the project in Apache NetBeans and run it from the IDE.
 
-## 💻 Tecnologías y Requisitos
+## Documentation
 
-* **Lenguaje de Programación:** Java.
-* **Entorno de Desarrollo (IDE):** Apache NetBeans IDE.
-* **Tipo de Aplicación:** Desktop (Interfaz Gráfica Swing/AWT).
-* **Requisitos de Ejecución:** Java Runtime Environment (JRE) / Máquina Virtual de Java (JVM).
+- [User manual](Manual_Usuario_ENCRIPTA_KB_VF.pdf) (Spanish)
+- [System manual](Manual_Sistema_ENCRIPTA_KB_VF.pdf) (Spanish)
 
-## 🚀 Cómo Ejecutar el Proyecto
+## Project structure
 
-1.  **Clonar el repositorio:**
-    ```bash
-    git clone [https://github.com/valeriaflorezs/ENCRIPT-A.git](https://github.com/tu-usuario/ENCRIPT-A.git)
-    ```
-2.  **Ejecutar el JAR (Recomendado):** Navega a la carpeta donde se encuentra el archivo JAR (usualmente `/dist/` o `/bin/`) y ejecuta:
-    ```bash
-    java -jar Segundo_Lab_Encriptador-Morse_KB_VF.jar
-    ```
-3.  **Compilar en NetBeans:** Abre el proyecto en NetBeans IDE para acceder al código fuente y compilarlo directamente.
+```
+inicio.java          # start screen
+Encriptador.java     # text → Morse
+Desencriptador.java  # Morse → text
+*.jar                # runnable build
+```
 
-## 📄 Documentación
+## Authors
 
-La documentación del proyecto está disponible en formato PDF:
-
-* [Manual de Usuario](Manual_Usuario_ENCRIPTA_KB_VF.pdf)
-* [Manual del Sistema / Diseño Técnico](Manual_Sistema_ENCRIPTA_KB_VF.pdf)
-
----
-
-## 👥 Autoras
-
-* Katherin Barrera
-* **Valeria Florez**
+- **Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
+- Katherin Barrera López
